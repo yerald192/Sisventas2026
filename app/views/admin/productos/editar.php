@@ -32,7 +32,7 @@
             </div>
             <div class="col-md-2 form-group">
                 <label for="stock">Stock :</label>
-                <input type="number" class="form-control" name="stock" id="stock" min="1" value="<?= htmlspecialchars($producto['stock_actual']) ?>" required value="1">
+                <input type="number" class="form-control" name="stock" id="stock" min="1" value="<?= htmlspecialchars($producto['stock_actual']) ?>" required>
             </div>
             <div class="col-md-2 form-group">
                 <label for="estado">Estado :</label>

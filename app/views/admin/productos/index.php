@@ -31,7 +31,7 @@
                     <td><?php echo $producto['stock_actual']; ?></td>
                     <td class="p-2">
                         <a class="btn btn-outline-primary" title="Editar" href="<?= BASE_URL ?>/admin/productos/editar/<?= $producto['id'] ?>"><i class="fa fa-edit"></i></a>
-                        <a class="btn btn-outline-danger" title="Eliminar" href="<?= BASE_URL ?>/admin/productos/eliminar/<?= $producto['id'] ?>"><i class="fa fa-trash"></i></a>
+                        <a class="btn btn-outline-danger" title="Eliminar" href="<?= BASE_URL ?>/admin/productos/eliminar/<?= $producto['id'] ?>" onclick="return confirm('Estas seguro de eliminar el producto o te equivocaste')" data-sigi-confirm><i class="fa fa-trash"></i></a>
                     </td>
                 </tr>
             <?php } ?>
